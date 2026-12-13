@@ -1,0 +1,7 @@
+tutor_id,name,subjects,grade_bands,languages,hourly_rate,weekly_availability,rating,reliability_score
+T01,Aarav Sharma,mathematics|physics,9-10|11-12,english|hindi,800,MON 17:00-21:00;TUE 17:00-21:00;WED 17:00-21:00;THU 17:00-21:00;FRI 17:00-21:00,4.80,4.90
+T02,Priya Nair,mathematics|chemistry,6-8|9-10,english|malayalam,700,MON 16:00-21:00;WED 16:00-21:00;FRI 16:00-21:00;SAT 10:00-14:00,4.70,4.80
+T03,Rohan Verma,physics|chemistry,11-12,english|hindi,900,TUE 18:00-21:30;THU 18:00-21:30;SAT 09:00-13:00,4.60,4.70
+T04,Sneha Kulkarni,mathematics|english,1-5|6-8|9-10,english|marathi,600,MON 18:00-21:00;TUE 18:00-21:00;WED 18:00-21:00;SUN 10:00-13:00,4.50,4.85
+T05,Vikram Rao,biology|chemistry,9-10|11-12,english|telugu,750,MON 15:00-20:00;THU 15:00-20:00;SAT 14:00-18:00,4.90,4.95
+T06,Ananya Das,english|history,1-5|6-8,english|bengali,550,TUE 16:00-20:00;FRI 16:00-20:00;SUN 11:00-15:00,4.40,4.60

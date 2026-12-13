@@ -1,0 +1,7 @@
+request_id,session_id,student_id,subject,grade,language,preferred_start,duration_minutes,package_id,coupon_id,booking_type,tutor_id
+REQ01,SES01,S01,mathematics,10,english,2026-10-05T18:00:00,60,,,,
+REQ02,SES02,S02,physics,12,english,2026-10-06T18:30:00,60,,,,
+REQ03,SES03,S03,mathematics,7,english,2026-10-07T16:30:00,45,,,,
+REQ04,SES04,S04,english,5,english,2026-10-09T17:00:00,30,,,,
+REQ05,SES05,S05,physics,9,hindi,2026-10-08T19:00:00,60,,,,
+REQ06,SES06,S01,mathematics,10,english,2026-10-12T18:00:00,60,,,,

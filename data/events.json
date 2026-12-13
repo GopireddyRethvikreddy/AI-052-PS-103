@@ -1,0 +1,76 @@
+[
+  {
+    "event_id": "EV01",
+    "event_type": "CONFIRM",
+    "session_id": "SES01",
+    "timestamp": "2026-10-05T10:00:00"
+  },
+  {
+    "event_id": "EV02",
+    "event_type": "CONFIRM",
+    "session_id": "SES02",
+    "timestamp": "2026-10-05T11:00:00"
+  },
+  {
+    "event_id": "EV03",
+    "event_type": "CONFIRM",
+    "session_id": "SES03",
+    "timestamp": "2026-10-06T09:00:00"
+  },
+  {
+    "event_id": "EV04",
+    "event_type": "COMPLETE",
+    "session_id": "SES01",
+    "timestamp": "2026-10-05T19:05:00"
+  },
+  {
+    "event_id": "EV05",
+    "event_type": "RATE",
+    "session_id": "SES01",
+    "score": 5,
+    "timestamp": "2026-10-05T19:15:00"
+  },
+  {
+    "event_id": "EV06",
+    "event_type": "CANCEL_TUTOR",
+    "session_id": "SES02",
+    "timestamp": "2026-10-06T15:00:00"
+  },
+  {
+    "event_id": "EV07",
+    "event_type": "COMPLETE",
+    "session_id": "SES03",
+    "timestamp": "2026-10-07T17:20:00"
+  },
+  {
+    "event_id": "EV08",
+    "event_type": "CANCEL_STUDENT",
+    "session_id": "SES04",
+    "timestamp": "2026-10-09T15:00:00"
+  },
+  {
+    "event_id": "EV09",
+    "event_type": "CONFIRM",
+    "session_id": "SES05",
+    "timestamp": "2026-10-08T10:00:00"
+  },
+  {
+    "event_id": "EV10",
+    "event_type": "NO_SHOW_STUDENT",
+    "session_id": "SES05",
+    "waited_minutes": 12,
+    "timestamp": "2026-10-08T19:15:00"
+  },
+  {
+    "event_id": "EV11",
+    "event_type": "CONFIRM",
+    "session_id": "SES06",
+    "timestamp": "2026-10-11T10:00:00"
+  },
+  {
+    "event_id": "EV12",
+    "event_type": "COMPLETE",
+    "session_id": "SES06",
+    "timestamp": "2026-10-12T19:05:00"
+  }
+]
